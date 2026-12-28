@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Model weights: Ultralytics downloads these on first run
+*.pt

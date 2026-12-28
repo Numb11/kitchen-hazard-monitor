@@ -1,0 +1,5 @@
+ultralytics==8.4.7
+opencv-python==4.13.0.90
+bleak==2.1.1
+pyttsx3==2.99
+pywin32==311
